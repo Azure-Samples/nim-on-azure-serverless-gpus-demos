@@ -12,5 +12,5 @@ azure-monitor-opentelemetry
 azure-monitor-opentelemetry-exporter
 opentelemetry-exporter-otlp-proto-grpc
 opentelemetry-semantic-conventions-ai
-pydantic-ai==1.9.0
+pydantic-ai==1.56.0
 faker
